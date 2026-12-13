@@ -1,11 +1,12 @@
 # Pangolin VPN 中文文档
 
-Pangolin VPN 官方产品信息与公开文档。平台和版本信息仍在核实中。
+从安装、连接到排障的公开参考。完整使用说明见[官网用户手册](https://pangolin.yanmeiai.com/zh/docs/)。
 
-## 产品与指南
+## 安装与使用
 
 - [产品与功能](product/overview.zh-CN.md)
 - [安装与首次连接](guides/install.zh-CN.md)
+- [Chrome 扩展安装](guides/install-chrome.zh-CN.md)
 
 ## 技术说明
 
@@ -19,4 +20,4 @@ Pangolin VPN 官方产品信息与公开文档。平台和版本信息仍在核�
 
 - [仓库基础结构与文档建设计划](plans/repository-scope.zh-CN.md)
 
-[English documentation](index.md) · [GitHub 项目首页](../README.md) · [官方网站](https://pangolin.yanmeiai.com/)
+[English documentation](index.md) · [GitHub 项目首页](../README.zh-CN.md) · [官方网站](https://pangolin.yanmeiai.com/)

@@ -1,11 +1,15 @@
 # Pangolin VPN Documentation
 
-[简体中文](index.zh-CN.md) and public documentation. Platform specific release information is still being verified.
+[简体中文](index.zh-CN.md) · [Official user guide](https://pangolin.yanmeiai.com/docs/)
 
-## Product and guides
+Public reference for installing, connecting and troubleshooting Pangolin.
+
+## Install and get started
 
 - [Product and features](product/overview.md)
 - [Installation and first connection](guides/install.md)
+
+- [Install the Chrome extension](guides/install-chrome.md)
 
 ## Technical reference
 

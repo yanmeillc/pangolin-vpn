@@ -7,7 +7,7 @@
 1. Check whether your internet connection works with the VPN disconnected.
 2. Check the app’s displayed error and current connection state.
 3. If offered by the app, try another available server.
-4. Check official product information for updates or service notices.
+4. Check [service status](https://pangolin.yanmeiai.com/status/) and the official site for updates.
 
 ## Connection is slow
 
@@ -15,7 +15,7 @@ Compare the connection with the VPN disconnected and connected under similar con
 
 ## Where can I download the app?
 
-Use the [installation guide](../guides/install.md) and official website. A verified download matrix has not yet been published here.
+Use the [platform installation guide](../guides/install.md) to find the official package. For missing extensions, authorization loops or proxy conflicts, see [Chrome installation and troubleshooting](../guides/install-chrome.md).
 
 ## How do I report a problem?
 
