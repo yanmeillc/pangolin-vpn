@@ -1,11 +1,13 @@
 # 常见问题与故障排查
 
+[English](troubleshooting.md)
+
 ## 无法连接
 
 1. 断开 VPN 后，确认网络连接本身是否正常。
 2. 查看应用显示的错误信息和当前连接状态。
 3. 如果应用提供其他服务器选项，可以尝试切换服务器。
-4. 查看官方产品信息，确认是否有更新或服务公告。
+4. 查看[服务状态](https://pangolin.yanmeiai.com/zh/status/)及官网是否有更新。
 
 ## 连接速度较慢
 
@@ -13,7 +15,7 @@
 
 ## 从哪里下载应用？
 
-请查看[安装指南](../guides/install.zh-CN.md)并通过官方网站确认。目前本仓库还没有经过核实的下载列表。
+请从[平台安装指南](../guides/install.zh-CN.md)查找官方安装包。Chrome 扩展加载、授权或代理冲突问题请看 [Chrome 扩展指南](../guides/install-chrome.zh-CN.md)。
 
 ## 如何报告问题？
 

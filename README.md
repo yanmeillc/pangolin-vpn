@@ -17,7 +17,7 @@ This is the official public product information and documentation repository mai
 - Simple connect and disconnect controls.
 - Connection status and available usage information.
 
-Feature availability can vary by platform and release. Check current official information before installing. A verified platform, version and download matrix has not yet been added here.
+Features and installation channels vary by platform. Start with the [installation guide](docs/guides/install.md), then get the package from [official Downloads](https://pangolin.yanmeiai.com/#download) or [GitHub Releases](https://github.com/yanmeillc/pangolin-vpn/releases).
 
 ## Documentation
 
@@ -25,9 +25,9 @@ Feature availability can vary by platform and release. Check current official in
 | --- | --- |
 | Product and features | [Overview](docs/product/overview.md) |
 | Installation and first connection | [Guide](docs/guides/install.md) |
+| Chrome extension | [Installation and authorization](docs/guides/install-chrome.md) |
 | Public technical documentation | [Connection model](docs/technical/connection-model.md) |
 | FAQ and troubleshooting | [Support guide](docs/support/troubleshooting.md) |
-| Repository design and next steps | [Foundation](docs/plans/repository-scope.md) |
 
 GitHub renders the Markdown documentation directly. Consult the official website for hosted product information.
 
