@@ -1,19 +1,23 @@
 # Installation and first connection
 
-> [简体中文](install.zh-CN.md), minimum operating system versions and installation steps are pending verification. This guide does not provide executable installation commands.
+[简体中文](install.zh-CN.md) · [Official user guide](https://pangolin.yanmeiai.com/docs/)
 
-## Find the official installer
+## Choose your device
 
-1. Visit the [official website](https://pangolin.yanmeiai.com/) and check current platform availability.
-2. Follow the download or store link provided there. Confirm the application identity and publisher before installation.
-3. Follow the platform instructions and review any VPN permission request.
-4. Open the app and follow its onboarding. Select an available server and connect.
-5. Confirm the connection status in the app. Disconnect when finished.
+| Device | How to install |
+| --- | --- |
+| Windows 10 / 11 x64 | Get the installer from [Downloads](https://pangolin.yanmeiai.com/#download) and follow the [Windows guide](https://pangolin.yanmeiai.com/docs/install-windows/). |
+| macOS 12 or later | Download the ZIP, unpack it, and drag Pangolin to Applications. See the [Mac guide](https://pangolin.yanmeiai.com/docs/install-mac/). |
+| Android 9 or later | Download the APK from the official site. If asked, grant install permission to the app you are installing from and turn it off afterward. See the [Android guide](https://pangolin.yanmeiai.com/docs/install-android/). |
+| iPhone / iPad | Check [Downloads](https://pangolin.yanmeiai.com/#download) for the current invitation channel. Eligible members can also [use a third-party client](https://pangolin.yanmeiai.com/docs/third-party-clients/). |
+| Desktop Chrome 120 or later | Download the ZIP and load it unpacked. Follow the [Chrome extension guide](install-chrome.md). |
 
-## Information to add after verification
+The official site lists the current links for each platform. Published installers and checksums are also available from [GitHub Releases](https://github.com/yanmeillc/pangolin-vpn/releases).
 
-- Supported platforms and minimum OS versions.
-- Official download/store links and applicable release versions.
-- Platform specific permissions, update and uninstall steps.
+## Connect for the first time
 
-If installation or connection fails, consult [troubleshooting](../support/troubleshooting.md).
+1. Sign in with your existing account or [sign up on the website](https://pangolin.yanmeiai.com/register/).
+2. In a native app, check the app name in the system prompt before allowing the network configuration on first connection. In Chrome, confirm extension authorization on the official website.
+3. Keep smart server selection or pick an available server, select Connect, and check that the client shows Connected. Disconnect when finished.
+
+If something goes wrong, start with [troubleshooting](../support/troubleshooting.md). To check your plan or remove old devices, open the [web User Center](https://pangolin.yanmeiai.com/user/).

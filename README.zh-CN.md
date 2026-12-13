@@ -15,7 +15,7 @@ Pangolin VPN 是一项跨平台 VPN 服务，致力于让加密连接、服务�
 - 简单的连接和断开控制。
 - 查看连接状态及可用的用量信息。
 
-功能可用性可能因平台和版本而异。安装前请查看当前官方信息。本仓库尚未提供经过核实的平台、版本和下载列表。
+安装渠道与功能随平台和版本而异。请先看[安装指南](docs/guides/install.zh-CN.md)，再从[官网下载区](https://pangolin.yanmeiai.com/zh/#download)或 [GitHub Releases](https://github.com/yanmeillc/pangolin-vpn/releases) 获取安装包。
 
 ## 文档
 
@@ -23,9 +23,9 @@ Pangolin VPN 是一项跨平台 VPN 服务，致力于让加密连接、服务�
 | --- | --- |
 | 产品与功能 | [产品介绍](docs/product/overview.zh-CN.md) |
 | 安装与首次连接 | [安装指南](docs/guides/install.zh-CN.md) |
+| Chrome 扩展 | [安装与授权](docs/guides/install-chrome.zh-CN.md) |
 | 公开技术说明 | [连接模型](docs/technical/connection-model.zh-CN.md) |
 | 常见问题与故障排查 | [支持指南](docs/support/troubleshooting.zh-CN.md) |
-| 仓库建设计划 | [文档计划](docs/plans/repository-scope.zh-CN.md) |
 
 GitHub 会直接渲染 Markdown 文档。托管的产品信息请查看官方网站。
 
@@ -42,7 +42,7 @@ python3 -m http.server 8000
 
 ## 反馈与贡献
 
-可以通过 GitHub Issue 提交已清理的 Bug 报告、功能建议或文档修正。提交前请阅读 [贡献指南](CONTRIBUTING.md)。请勿发布个人信息、凭证或未经清理的诊断日志。
+可以通过 GitHub Issue 提交已清理的 Bug 报告、功能建议或文档修正。提交前请阅读 [贡献指南](CONTRIBUTING.zh-CN.md)。请勿发布个人信息、凭证或未经清理的诊断日志。
 
 私密支持和安全问题请联系 [admin@yanmeiai.com](mailto:admin@yanmeiai.com)，详见 [安全报告说明](SECURITY.md)。
 
